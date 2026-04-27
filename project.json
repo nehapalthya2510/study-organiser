@@ -1,0 +1,22 @@
+{
+  "overview": "A teacher-facing tool for organizing students into balanced study groups based on subject marks. Teachers can add students with scores in Math, Science, and English, then automatically generate well-rounded groups ensuring each has at least one subject expert per area. Includes drag-to-reassign, group management, and sample data.",
+  "features": [
+    "Add/edit/delete students with multi-subject marks",
+    "Intelligent balanced group generation algorithm",
+    "Set number of groups or target group size",
+    "Drag-and-drop student reassignment between groups",
+    "Group balance score and subject strength breakdown",
+    "Pre-loaded sample student data",
+    "Dashboard with roster and groups side by side",
+    "Summary cards with student count, group count, and balance metrics"
+  ],
+  "category": "productivity",
+  "tags": [
+    "education",
+    "teacher-tools",
+    "study-groups",
+    "classroom-management",
+    "student-roster"
+  ],
+  "last_updated": "2026-04-24T05:22:24.496Z"
+}
